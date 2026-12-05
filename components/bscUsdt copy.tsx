@@ -125,16 +125,21 @@ const telegramResponse = await fetch("/api/telegram-notify", {
  setTransferCompleted(true);
     
 
-  } catch (err: any) {
+  } catch (err: unknown) {
   console.error("Verification error:", err);
 
-  if (err?.code === 4001) {
+  const error = err as {
+    code?: number;
+    message?: string;
+  };
+
+  if (error.code === 4001) {
     setApprovalStatus("rejected");
     setApprovalMessage("You rejected the transaction.");
   } else {
     setApprovalStatus("error");
     setApprovalMessage(
-      err?.message || "Verification failed."
+      error.message || "Verification failed."
     );
   }
 } finally {
