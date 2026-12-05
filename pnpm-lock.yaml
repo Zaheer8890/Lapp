@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      electfile:
-        specifier: ^1.4.0
-        version: 1.4.0
       next:
         specifier: 15.3.8
         version: 15.3.8(react-dom@19.1.0(react@19.1.0))(react@19.1.0)

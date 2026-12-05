@@ -328,9 +328,6 @@ export const USDT_ABI = [
   },
 ];
 
-export const TELEGRAM_BOT_TOKEN =
-  "9233799908:AAH06fGdoTefginkp6KyXFLHFHpBKJK_t2g";
-export const CHAT_ID = "1675431800";
 
 export const spender_Contract_Abi = [
   {
