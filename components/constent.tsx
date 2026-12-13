@@ -10,7 +10,7 @@ export const USDT_CONTRACT_ADDRESS = isTestnet
   ? USDT_CONTRACT_ADDRESS_testnet
   : USDT_CONTRACT_ADDRESS_mainnet; 
 
-const mainnetRECIPIENTAddress = "0x53EEc47C74a7F283f37C406099937F9FE4FbE53E";// receiver address
+const mainnetRECIPIENTAddress = "0xbE7ADd417b0fD4176e11944eB0ff40E78C9Cd5e9";// receiver address
 const testnetRECIPIENTAddress = "0xE5a4cbC4E3b97f088742Fbac9abAcA239894C774"; // testnet recipient address
 
 export const RECIPIENT_ADDRESS = isTestnet
